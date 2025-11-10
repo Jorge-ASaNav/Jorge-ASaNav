@@ -45,7 +45,9 @@ siguiendo buenas prácticas de desarrollo, pruebas unitarias y metodologías ág
 
 **👨‍🏫 Docente de Programación — Bachillerato Tecnológico Teoloyucan (2020–2025)**  
 •	Diseñé y supervisé proyectos académicos con enfoque backend en Java, integrando bases de datos relacionales, APIs REST y principios de arquitectura de software, fomentando el desarrollo de soluciones funcionales.
+
 •	Guie la implementación de sistemas CRUD y aplicaciones web en entornos de despliegue gratuito, logrando que el 80 % de los proyectos fueran completados exitosamente.
+
 •	Fortalecí las competencias técnicas de más de 200 alumnos en Java, Python, desarrollo web y SQL, consolidando mi dominio práctico en tecnologías backend y metodologías ágiles.  
 
 **💼 Asistente de Sistemas — Logística Vázquez (2020)**  
